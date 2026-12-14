@@ -2,6 +2,9 @@
 
 I built an Active Directory onboarding lab for a fictional healthcare organization, organized four departments with role-based security groups, and verified 15 user accounts with PowerShell. I also investigated a simulated access ticket, corrected the user’s placement, group membership, and account details, and documented how I verified each change.
 
+- [Read the NMG-0047 incident investigation](Incident-Reports/NMG-0047-Resolution.txt)
+- [See how I verified 15 accounts with PowerShell](Screenshots/10-powershell-user-attribute-verification.png)
+
 ## Problem Statement
 
 Northstar Medical Group is a fictional healthcare organization that relied on a third-party managed service provider (MSP) to manage employee accounts and access. As the organization grew, accounts were provisioned manually and access was assigned ad hoc, with no consistent role-based policy or reliable audit trail. That made it difficult to verify who had access to sensitive resources and created HIPAA compliance risks in the scenario.
