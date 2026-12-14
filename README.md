@@ -1,5 +1,7 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
+I built an Active Directory onboarding lab for a fictional healthcare organization, organized four departments with role-based security groups, and verified 15 user accounts with PowerShell. I also investigated a simulated access ticket, corrected the user’s placement, group membership, and account details, and documented how I verified each change.
+
 ## Problem Statement
 
 Northstar Medical Group is a fictional healthcare organization that relied on a third-party managed service provider (MSP) to manage employee accounts and access. As the organization grew, accounts were provisioned manually and access was assigned ad hoc, with no consistent role-based policy or reliable audit trail. That made it difficult to verify who had access to sensitive resources and created HIPAA compliance risks in the scenario.
@@ -42,6 +44,6 @@ Video walkthrough link to be added after recording on Day 6.
 | Path | What it contains |
 | --- | --- |
 | `README.md` | Project overview, timeline, accomplishments, and walkthrough placeholder |
-| `Documentation/` | Planned home for the domain configuration, security group documentation, user inventory, and `RBAC-Structure.md` |
-| `Screenshots/` | Planned home for reviewed screenshots from Days 1–4 |
-| `Incident-Reports/` | Planned home for the Day 4 `NMG-0047-Resolution.txt` report |
+| [`Documentation/`](Documentation/) | Domain configuration, security group documentation, the 15-account inventory, and the [RBAC structure](Documentation/RBAC-Structure.md). |
+| [`Screenshots/`](Screenshots/) | Lab evidence organized by day, including PowerShell verification and diagnostic follow-up. |
+| [`Incident-Reports/`](Incident-Reports/) | The [NMG-0047 investigation, corrections, and verification](Incident-Reports/NMG-0047-Resolution.txt). |
