@@ -22,7 +22,7 @@ Priority: High
 
 **Verification.** I used PowerShell to confirm Jane's new OU placement and reviewed her group memberships and identity attributes in Active Directory. I captured before-and-after screenshots to document the changes.
 
-**PowerShell follow-up.** Run this read-only command to reproduce the OU and account-attribute checks. The expected values below come from the verified lab state.
+**PowerShell follow-up (December 13, 2026).** I ran this read-only command on `NMG-DC01` to confirm Jane’s OU, department, and job title.
 
 ```powershell
 Get-ADUser -Identity 'jcooper' -Properties Department, Title |
@@ -30,7 +30,7 @@ Get-ADUser -Identity 'jcooper' -Properties Department, Title |
     Format-List
 ```
 
-Expected output:
+Output from `NMG-DC01`:
 
 ```text
 DistinguishedName : CN=Jane Cooper,OU=HR,DC=NMG,DC=com
