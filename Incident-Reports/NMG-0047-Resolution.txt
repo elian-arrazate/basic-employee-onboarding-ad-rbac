@@ -1,5 +1,7 @@
 Northstar Medical Group – Support Ticket Resolution
 
+Simulated lab ticket
+
 Ticket number: NMG-0047
 
 Affected user: Jane Cooper (jcooper@NMG.com)
@@ -20,4 +22,4 @@ Resolution status: Jane's Active Directory configuration was corrected and verif
 
 Date resolved: December 12, 2026
 
-Resolved by: Elian Arrazate (IT New Hire)
+Resolved by: Elian Arrazate (Lab author)
