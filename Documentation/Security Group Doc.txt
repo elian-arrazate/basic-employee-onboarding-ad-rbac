@@ -13,6 +13,8 @@ Security groups created:
 Group scope: Global
 Group type: Security
 
+Organizational units organize accounts within the directory. Security groups collect accounts by department and represent the access each role is intended to have.
+
 Purpose of each OU:
 - Finance: Accounting, budgeting and financial operations.
 - HR: Employee records, recruitment and personnel management.

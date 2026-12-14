@@ -7,11 +7,13 @@ I built an Active Directory onboarding lab for a fictional healthcare organizati
 
 ## Problem Statement
 
-Northstar Medical Group is a fictional healthcare organization that relied on a third-party managed service provider (MSP) to manage employee accounts and access. As the organization grew, accounts were provisioned manually and access was assigned ad hoc, with no consistent role-based policy or reliable audit trail. That made it difficult to verify who had access to sensitive resources and created HIPAA compliance risks in the scenario.
+Northstar Medical Group is a fictional healthcare organization that relied on a third-party managed service provider (MSP) to manage employee accounts and access. As the organization grew, accounts were provisioned manually and access was assigned ad hoc, with no consistent role-based policy or reliable audit trail. That made it difficult to verify who had access to sensitive resources and whether it matched their job responsibilities.
 
 ## Solution Overview
 
-I built the `NMG.com` Active Directory domain on Windows Server using UTM on macOS. I created organizational units (OUs) and security groups for Finance, HR, IT, and Operations. I used a flat role-based access control (RBAC) model with one security group per department to represent intended access. I provisioned 15 user accounts, assigned department group memberships, and verified all 15 accounts with PowerShell. For simulated ticket `NMG-0047`, I investigated Jane’s account with PowerShell and Active Directory, moved her from the Operations OU to the HR OU, replaced her `Operations-Users` membership with `HR-Users`, and corrected her department and job title. I verified the updated directory configuration. The lab covered directory structure and group membership. Shared-drive permissions and departmental Group Policies were outside its scope.
+I built the `NMG.com` Active Directory domain on Windows Server using UTM on macOS. I created organizational units (OUs) and security groups for Finance, HR, IT, and Operations. I used a flat role-based access control (RBAC) model with one security group per department to represent intended access. I provisioned 15 user accounts, assigned department group memberships, and verified all 15 accounts with PowerShell.
+
+For simulated ticket `NMG-0047`, I investigated Jane’s account with PowerShell and Active Directory, moved her from the Operations OU to the HR OU, replaced her `Operations-Users` membership with `HR-Users`, and corrected her department and job title. I verified the updated directory configuration. The lab covered directory structure and group membership. Shared-drive permissions and departmental Group Policies were outside its scope.
 
 ## Video Walkthrough
 
@@ -37,16 +39,13 @@ Video walkthrough link to be added after recording on Day 6.
 
 ## Key Accomplishments
 
-- Built the `NMG.com` Active Directory domain from scratch.
-- Organized four departments into OUs and mapped each department to a security group for intended access.
-- Provisioned and verified 15 employee accounts.
-- Traced a simulated access issue to two directory configuration problems and verified the corrected OU, group membership, and identity attributes.
+- Provisioned 15 lab accounts across four departments and verified their account attributes with PowerShell.
+- Resolved a simulated access issue and verified the corrected OU, group membership, department, and job title.
 
 ## Repository Structure
 
 | Path | What it contains |
 | --- | --- |
-| `README.md` | Project overview, timeline, accomplishments, and walkthrough placeholder |
 | [`Documentation/`](Documentation/) | Domain configuration, security group documentation, the 15-account inventory, and the [RBAC structure](Documentation/RBAC-Structure.md). |
 | [`Screenshots/`](Screenshots/) | Lab evidence organized by day, including PowerShell verification and diagnostic follow-up. |
 | [`Incident-Reports/`](Incident-Reports/) | The [NMG-0047 investigation, corrections, and verification](Incident-Reports/NMG-0047-Resolution.md). |

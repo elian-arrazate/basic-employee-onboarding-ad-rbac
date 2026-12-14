@@ -2,6 +2,11 @@
 
 ## Key Evidence
 
+### Day 1 — Domain setup
+
+- [Server Manager](Day1-03-domain-controller-success.png) — Shows the Windows Server configured for the lab domain.
+- [Active Directory verification](Day1-06-active-directory-verification.png) — Shows `NMG-DC01` under Domain Controllers in Active Directory Users and Computers.
+
 ### Day 2 — Department structure
 
 - [Department structure](Day2-3-complete-ou-and-security-group-structure.png) — Shows how Finance, HR, IT, and Operations were organized in Active Directory, with a security group for each department.
@@ -21,5 +26,5 @@
 
 ### Diagnostic follow-up
 
-- [Domain controller diagnostic results](2026-12-13-NMG-DC01-DCDiag-Follow-Up.jpg) — Shows which checks passed and which two flagged errors during the follow-up run.
-- [DFS Replication recovery](2026-12-13-NMG-DC01-DFSR-Event-1206-Recovery.jpg) — Shows that the replication service reconnected to the domain controller and read its settings about five minutes after the error.
+- [Domain controller diagnostic results](2026-12-13-NMG-DC01-DCDiag-Follow-Up.jpg) — Shows the follow-up test results, including failures for `DFSREvent` and `SystemLog`.
+- [DFS Replication recovery](2026-12-13-NMG-DC01-DFSR-Event-1206-Recovery.jpg) — Shows Event 1206 confirming that DFS Replication regained access to its configuration about five minutes after the earlier error.

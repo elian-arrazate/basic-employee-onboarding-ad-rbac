@@ -2,3 +2,6 @@ Domain name: NMG.com
 Domain Controller name: NMG-DC01
 Static IP: 192.168.64.2
 Date completed: December 8, 2026
+
+Verification: I checked the server and domain in Server Manager and confirmed NMG-DC01 appeared under Domain Controllers in Active Directory Users and Computers.
+Evidence: Screenshots/Day1-03-domain-controller-success.png and Screenshots/Day1-06-active-directory-verification.png (linked in the Screenshots README).
