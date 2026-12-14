@@ -1,31 +1,47 @@
-# Basic Employee Onboarding (AD) (RBAC)
+# Basic Employee Onboarding (AD)(RBAC)
 
-## Project overview
+## Problem Statement
 
-I built a Windows Server Active Directory lab in UTM on macOS to simulate employee onboarding and access management for Northstar Medical Group, a fictional healthcare organization. The scenario focused on rebuilding the directory, organizing employee accounts, and using security groups to model role-based access control (RBAC).
+Northstar Medical Group is a fictional healthcare organization that relied on a third-party managed service provider (MSP) to manage employee accounts and access. As the organization grew, accounts were provisioned manually and access was assigned ad hoc, with no consistent role-based policy or reliable audit trail. That made it difficult to verify who had access to sensitive resources and created HIPAA compliance risks in the scenario.
 
-## Lab implementation
+## Solution Overview
+
+I built the `NMG.com` Active Directory domain on Windows Server using UTM on macOS. I created organizational units (OUs) and security groups for Finance, HR, IT, and Operations. I used a flat role-based access control (RBAC) model with one security group per department to represent intended access. I provisioned 15 user accounts, assigned department group memberships, and verified all 15 accounts with PowerShell. For simulated ticket `NMG-0047`, I investigated Jane’s OU placement with PowerShell, moved her account to the correct OU, added it to `Operations-Users`, and verified both corrections. The lab covered directory structure and group membership. Shared-drive permissions and departmental Group Policies were outside its scope.
+
+## Video Walkthrough
+
+Video walkthrough link to be added after recording on Day 6.
+
+## Tools Used
+
+- Windows Server
+- Active Directory Domain Services (AD DS)
+- UTM on macOS
+- PowerShell
+- GitHub
+
+## Project Timeline
 
 | Day | Work completed |
 | --- | --- |
-| 1 | Successfully set up the Active Directory domain in UTM on macOS, preparing it for organizational units and user accounts. |
-| 2 | Built the organizational unit (OU) structure and created departmental security groups. |
-| 3 | Provisioned 15 user accounts, assigned group memberships, and verified all 15 accounts with PowerShell. |
-| 4 | Investigated support ticket NMG-0047, corrected both directory issues, and verified the changes. |
+| 1 | Created the `NMG.com` domain and promoted the server to a domain controller. The domain was ready for organizational units and user accounts. |
+| 2 | Built the departmental OU structure and security groups. |
+| 3 | Provisioned 15 employee accounts, assigned group memberships, and verified the accounts with PowerShell. |
+| 4 | Diagnosed and resolved the incorrect OU placement and missing group membership in ticket `NMG-0047`. |
+| 5 | Created the GitHub repository and began packaging the lab as a case study. |
 
-## Role-based access control
+## Key Accomplishments
 
-I used departmental security groups and user assignments to model intended access. Shared-drive permissions and departmental Group Policies are outside the scope of this implementation.
+- Built the `NMG.com` Active Directory domain from scratch.
+- Organized four departments into OUs and mapped each department to a security group for intended access.
+- Provisioned and verified 15 employee accounts.
+- Traced a simulated access issue to two directory configuration problems and verified both fixes.
 
-## Incident resolution — NMG-0047
+## Repository Structure
 
-I investigated Jane’s reported access issue and found two directory problems. Her account was missing membership in Operations-Users, and it was placed in the wrong OU. I used PowerShell to investigate the OU placement, corrected the membership and placement, and verified both changes in Active Directory.
-
-## Repository layout
-
-| Path | Contents |
+| Path | What it contains |
 | --- | --- |
-| README.md | Project overview and implementation summary |
-| Documentation/ | Domain setup notes, OU structure, user list, and RBAC documentation |
-| Screenshots/ | Reviewed evidence of the domain, OUs, users, group memberships, and ticket resolution |
-| Incident-Reports/NMG-0047-Resolution.txt | Incident investigation, corrective actions, and verification |
+| `README.md` | Project overview, timeline, accomplishments, and walkthrough placeholder |
+| `Documentation/` | Planned home for the domain configuration, security group documentation, user inventory, and `RBAC-Structure.md` |
+| `Screenshots/` | Planned home for reviewed screenshots from Days 1–4 |
+| `Incident-Reports/` | Planned home for the Day 4 `NMG-0047-Resolution.txt` report |
