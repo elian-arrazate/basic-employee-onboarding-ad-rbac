@@ -1,0 +1,22 @@
+Northstar Medical Group — Day 2 Documentation
+
+Domain name: NMG.com
+
+OUs created: Finance, HR, IT, Operations
+
+Security groups created:
+- Finance-Users
+- HR-Users
+- IT-Users
+- Operations-Users
+
+Group scope: Global
+Group type: Security
+
+Purpose of each OU:
+- Finance: Accounting, budgeting and financial operations.
+- HR: Employee records, recruitment and personnel management.
+- IT: Technology infrastructure, systems and technical support.
+- Operations: Day-to-day business operations.
+
+Date completed: December 9, 2026

@@ -1,0 +1,21 @@
+Northstar Medical Group — Day 3 user provisioning snapshot
+December 12, 2026 | 15 fictional lab accounts
+
+Username | UPN | Department | Job title | Day 3 group assignment
+dchen | dchen@NMG.com | Finance | Finance Manager | Finance-Users
+kmills | kmills@NMG.com | Finance | Finance Analyst | Finance-Users
+rhayes | rhayes@NMG.com | Finance | Payroll Specialist | Finance-Users
+lpark | lpark@NMG.com | Finance | Accounts Payable | Finance-Users
+storres | storres@NMG.com | HR | HR Manager | HR-Users
+jwhitfield | jwhitfield@NMG.com | HR | HR Recruiter | HR-Users
+mgrant | mgrant@NMG.com | HR | Benefits Coordinator | HR-Users
+mjohnson | mjohnson@NMG.com | IT | IT Administrator | IT-Users
+ppatel | ppatel@NMG.com | IT | Security Analyst | IT-Users
+tbrooks | tbrooks@NMG.com | IT | Help Desk Technician | IT-Users
+acoleman | acoleman@NMG.com | IT | Systems Engineer | IT-Users
+bfoster | bfoster@NMG.com | Operations | Operations Manager | Operations-Users
+jcooper | jcooper@NMG.com | Operations | Operations Coordinator | Operations-Users
+crivera | crivera@NMG.com | Operations | Facilities Supervisor | Operations-Users
+nross | nross@NMG.com | Operations | Scheduling Coordinator | Operations-Users
+
+Day 4 update: NMG-0047 moved Jane Cooper (jcooper) from Operations to HR, replaced Operations-Users with HR-Users, and updated her title to HR Payroll Specialist.
