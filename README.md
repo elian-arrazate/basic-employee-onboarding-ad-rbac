@@ -6,7 +6,7 @@ Northstar Medical Group is a fictional healthcare organization that relied on a 
 
 ## Solution Overview
 
-I built the `NMG.com` Active Directory domain on Windows Server using UTM on macOS. I created organizational units (OUs) and security groups for Finance, HR, IT, and Operations. I used a flat role-based access control (RBAC) model with one security group per department to represent intended access. I provisioned 15 user accounts, assigned department group memberships, and verified all 15 accounts with PowerShell. For simulated ticket `NMG-0047`, I investigated Jane’s OU placement with PowerShell, moved her account to the correct OU, added it to `Operations-Users`, and verified both corrections. The lab covered directory structure and group membership. Shared-drive permissions and departmental Group Policies were outside its scope.
+I built the `NMG.com` Active Directory domain on Windows Server using UTM on macOS. I created organizational units (OUs) and security groups for Finance, HR, IT, and Operations. I used a flat role-based access control (RBAC) model with one security group per department to represent intended access. I provisioned 15 user accounts, assigned department group memberships, and verified all 15 accounts with PowerShell. For simulated ticket `NMG-0047`, I investigated Jane’s account with PowerShell and Active Directory, moved her from the Operations OU to the HR OU, replaced her `Operations-Users` membership with `HR-Users`, and corrected her department and job title. I verified the updated directory configuration. The lab covered directory structure and group membership. Shared-drive permissions and departmental Group Policies were outside its scope.
 
 ## Video Walkthrough
 
@@ -35,7 +35,7 @@ Video walkthrough link to be added after recording on Day 6.
 - Built the `NMG.com` Active Directory domain from scratch.
 - Organized four departments into OUs and mapped each department to a security group for intended access.
 - Provisioned and verified 15 employee accounts.
-- Traced a simulated access issue to two directory configuration problems and verified both fixes.
+- Traced a simulated access issue to two directory configuration problems and verified the corrected OU, group membership, and identity attributes.
 
 ## Repository Structure
 
