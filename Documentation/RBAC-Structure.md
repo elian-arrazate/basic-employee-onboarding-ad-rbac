@@ -9,4 +9,4 @@ Post–Day 4 view of the fictional Northstar Medical Group lab. The access colum
 | IT | OU=IT,DC=NMG,DC=com | IT-Users | mjohnson, ppatel, tbrooks, acoleman | IT service desk and infrastructure administration resources |
 | Operations | OU=Operations,DC=NMG,DC=com | Operations-Users | bfoster, crivera, nross | Operations scheduling and logistics resources |
 
-Finance assignments are recorded in the Day 3 lab notes. A dedicated Finance-Users membership screenshot was unavailable. Jane Cooper’s updated HR membership was verified during ticket NMG-0047.
+Finance assignments are recorded in the Day 3 lab notes. The [Finance-Users membership screenshot](../Screenshots/Day3-Finance-Group-Membership.png) shows all four Finance lab accounts in the group’s Members tab. Jane Cooper’s updated HR membership was verified during ticket NMG-0047.
