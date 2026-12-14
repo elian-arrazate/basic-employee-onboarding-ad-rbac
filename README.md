@@ -32,7 +32,7 @@ Video walkthrough link to be added after recording on Day 6.
 | 1 | Created the `NMG.com` domain and promoted the server to a domain controller. The domain was ready for organizational units and user accounts. |
 | 2 | Built the departmental OU structure and security groups. |
 | 3 | Provisioned 15 employee accounts, assigned group memberships, and verified the accounts with PowerShell. |
-| 4 | Diagnosed and resolved the incorrect OU placement and missing group membership in ticket `NMG-0047`. |
+| 4 | Diagnosed and corrected the wrong OU placement, departmental group membership, and account details in ticket `NMG-0047`. |
 | 5 | Created the GitHub repository and began packaging the lab as a case study. |
 
 ## Key Accomplishments
