@@ -2,7 +2,7 @@
 
 I built an Active Directory onboarding lab for a fictional healthcare organization, organized four departments with role-based security groups, and verified 15 user accounts with PowerShell. I also investigated a simulated access ticket, corrected the user’s placement, group membership, and account details, and documented how I verified each change.
 
-- [Read the NMG-0047 incident investigation](Incident-Reports/NMG-0047-Resolution.txt)
+- [Read the NMG-0047 incident investigation](Incident-Reports/NMG-0047-Resolution.md)
 - [See how I verified 15 accounts with PowerShell](Screenshots/10-powershell-user-attribute-verification.png)
 
 ## Problem Statement
@@ -49,4 +49,4 @@ Video walkthrough link to be added after recording on Day 6.
 | `README.md` | Project overview, timeline, accomplishments, and walkthrough placeholder |
 | [`Documentation/`](Documentation/) | Domain configuration, security group documentation, the 15-account inventory, and the [RBAC structure](Documentation/RBAC-Structure.md). |
 | [`Screenshots/`](Screenshots/) | Lab evidence organized by day, including PowerShell verification and diagnostic follow-up. |
-| [`Incident-Reports/`](Incident-Reports/) | The [NMG-0047 investigation, corrections, and verification](Incident-Reports/NMG-0047-Resolution.txt). |
+| [`Incident-Reports/`](Incident-Reports/) | The [NMG-0047 investigation, corrections, and verification](Incident-Reports/NMG-0047-Resolution.md). |
