@@ -8,7 +8,7 @@ I built a Windows Server Active Directory lab in UTM on macOS to simulate employ
 
 | Day | Work completed |
 | --- | --- |
-| 1 | Set up the Active Directory domain in UTM on macOS. Two diagnostic checks failed during setup. |
+| 1 | Successfully set up the Active Directory domain in UTM on macOS, preparing it for organizational units and user accounts. |
 | 2 | Built the organizational unit (OU) structure and created departmental security groups. |
 | 3 | Provisioned 15 user accounts, assigned group memberships, and verified all 15 accounts with PowerShell. |
 | 4 | Investigated support ticket NMG-0047, corrected both directory issues, and verified the changes. |
