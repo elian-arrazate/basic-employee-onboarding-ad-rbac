@@ -17,7 +17,7 @@ For simulated ticket `NMG-0047`, I investigated Jane’s account with PowerShell
 
 ## Video Walkthrough
 
-Video walkthrough link to be added after recording on Day 6.
+[Watch the Active Directory IAM Lab walkthrough (4:15)](https://www.loom.com/share/ac0a9638b8a842c582c508f45e080196)
 
 ## Tools Used
 
